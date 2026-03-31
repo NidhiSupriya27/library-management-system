@@ -1,0 +1,114 @@
+body {
+    background: url('../assets/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* 🔥 Overlay effect */
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: -1;
+}
+
+/* 🔥 Container */
+.container {
+    text-align: center;
+    margin-top: 100px;
+    color: white;
+}
+
+/* 🔥 Heading */
+h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+/* 🔥 Dashboard numbers */
+h3 {
+    margin: 5px;
+}
+
+/* 🔥 Buttons (Homepage) */
+.buttons a {
+    display: block;
+    width: 300px;
+    margin: 12px auto;
+    padding: 14px;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.buttons a:hover {
+    background: #ff9800;
+    transform: scale(1.05);
+}
+
+/* 🔥 Form Styling */
+form {
+    text-align: center;
+}
+
+input, select {
+    padding: 10px;
+    width: 220px;
+    margin: 8px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* 🔥 Button Styling */
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #ff9800;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e68900;
+}
+
+/* 🔥 Table Styling (IMPORTANT) */
+table {
+    width: 70%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    color: black;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: black;
+    color: white;
+}
+
+td, th {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+/* 🔥 Links inside table */
+table a {
+    color: blue;
+    text-decoration: none;
+}
+
+table a:hover {
+    text-decoration: underline;
+}
